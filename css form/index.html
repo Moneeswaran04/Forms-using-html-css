@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESUME</title>
+    <style>
+        input[type="submit"],
+input[type="reset"] {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+img {
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+
+input[type="reset"] {
+    background-color: #f44336;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    opacity: 0.9;
+}
+
+    </style>
+</head>
+<body style="background-color: blanchedalmond;">
+    <div>
+        <center><h1><i> Registration Form </i></h1></center>
+    </div>
+    <br>
+    <center>
+    <div style="border: 2px solid; width: 400px ;height: 800px; border-radius: 20px; padding-left: 40px; background-color: azure;";>
+        <center>
+            <table>
+            <form>
+                <div>
+                     <tr>
+                <td>
+                    
+                </td>
+                <td>
+                    <img src="avathar.png" width="100px">
+                </td>
+            </tr>
+                <tr>
+                    <td>
+                        <label for="name"><b>Enter your Name : </b></label>
+                    </td>
+                    
+             
+                    <td>
+                        <input type="text" id="name"placeholder="Enter your Name" >
+                     </td>
+               </tr>
+                <br>
+                <br>
+                <tr>
+                    <td>
+                        <label for="email"><b>Enter your Email : </b></label>
+                    </td>
+               <td>
+                    <input type="email" name="email" placeholder="Enter your E-mail">
+               </td>
+                  </tr>
+                <tr>
+                    <td>
+                        <label for="password" ><b>Enter your Password : </b></label>
+                    </td>
+                    <td>
+                        <input type="password" placeholder ="Enter your Password ">
+                    </td>
+                </tr>
+              
+                <tr>
+                 <td>
+                    <label><b for="register_id">Enter your Register_Id : </b></label>
+                 </td>
+                 <td>
+                   <input type="text" id="register_id" placeholder="Enter yor Register_Id">
+                 </td>
+                </tr>
+               
+               <tr>
+                <td>
+                <label><b>Enter your Moblie_No :</b></label>
+                </td>
+                 <td>
+                <input type="number" id="number" placeholder="Enter your Moblie_No">
+                </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="name"><b>Enter your FatherName : </b></label>
+                    </td>
+                    
+             
+                    <td>
+                        <input type="text" id="name"placeholder="Enter your Father Name" >
+                     </td>
+               </tr>
+               <tr>
+                    <td>
+                        <label for="name"><b>Enter your MotherName : </b></label>
+                    </td>
+                    
+             
+                    <td>
+                        <input type="text" id="name"placeholder="Enter your MotherName" >
+                     </td>
+               </tr>
+                <tr>
+                    <td>
+                       <label for="Birthday"><b>Enter your Date of Birth  <span style="color: red;">*</span></b></label>
+                    </td>
+                    <td>
+                          <input type="date" id="Birthday">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <lable for="age" ><b>Enter your Age : </b></lable>
+                    </td>
+                    <td>
+                        <input type="number" id="age" >
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <lable for="gender"><b>Gender</b></lable>
+                    </td>
+                    <td>
+                        <input type="radio" name="gender">
+                        <label for="Male">Male</label>
+                        <input type="radio" name="gender">
+                        <label for="Female" > Female</label>
+                    </td>
+                    <td>
+                        
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Skills : </b></td>
+                    <td>
+                        <select>
+                            <option>JAVA</option>
+                            <option >PYTHON</option>
+                            <option>C</option>
+                            <option>JAVA SCRIPT</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label><b>Import CV file<span style="color: red;">* </span></b></label>
+                    </td>
+                    <td>
+                        <input type="file">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label><b>Import RESUME file<span style="color: red;">* </span></b></label>
+                    </td>
+                    <td>
+                        <input type="file">
+                    </td>
+                </tr>
+                
+           
+            <tr>
+                <td>
+                    <label for="URL"><b>LinkedIn URL :</b></label>
+                </td>
+                <td>
+                    <input type="url" name="URL"placeholder="paste here">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="search"><b>Portfolio WEB : </b></label>
+                </td>
+                <td>
+                    <input type="search" name="search" placeholder="tap to search">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="colour"><b>Colour :</b></label>
+                </td>
+                <td>
+                    <input type="color"name="colour"placeholder="color">
+                </td>
+            </tr>
+
+              <tr>
+                <td>
+                    <lable for="week"><b>Week : </b></lable>
+                   
+                </td>
+                <td>
+                     <input type="week" name="week" >
+                </td>
+            </tr>
+              <tr>
+                <td>
+                    <lable for="month"><b>Month : </b></lable>
+                   
+                </td>
+                <td>
+                     <input type="month" name="week" >
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="range"><b>RANGE :</b></label>
+                </td>
+                <td>
+                    <input type="range"name="range"placeholder="Range">
+                </td>
+            </tr>
+            <tr>
+              
+                <td>
+                    <input type="reset"name="Reset"placeholder="RESET">
+                </td> 
+                <td>
+                <input type="submit" value="Submit">
+
+             </td>
+            </tr>
+          
+            
+            <tr>
+                <td>
+                    <p hidden>This paragraph should be hidden.</p>
+                </td>
+            </tr>
+          </div>
+            </form> 
+         </table>
+         </center>
+    </center>
+</body>
+</html>
